@@ -1,4 +1,3 @@
-
 # AWS IoT MQTT Client
 
 Connects to AWS IoT Core over MQTT using
